@@ -28,3 +28,6 @@ Leading Item Categories	Fruits & Vegetables, Snack Foods
 Leading Fat Content	Regular – 776.32K
 Top Performing Outlet Type	Supermarket Type 1 – 787.55K
 Highest Establishment-Year Sales	2018 – 205K
+
+Demo
+https://github.com/BINDU-AM/Blinkit/blob/main/Blinkit%20sales%20analysis%20dashboard.png
